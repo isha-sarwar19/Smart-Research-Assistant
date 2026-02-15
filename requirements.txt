@@ -1,0 +1,33 @@
+# LLM (FREE - Groq)
+groq==0.4.2
+
+# Web Search (FREE - DuckDuckGo)
+duckduckgo-search==4.1.1
+
+# Web Scraping (FREE)
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Vector DB (FREE - Local ChromaDB)
+chromadb==0.4.22
+numpy<2.0  # Fixed version for ChromaDB compatibility
+
+# Embeddings (FREE - Local Model)
+sentence-transformers==2.3.1
+
+# Data Validation
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# Environment Management
+python-dotenv==1.0.1
+
+# CLI Interface
+rich==13.7.0
+
+# Utilities
+PyYAML==6.0.1
+
+# Development
+pytest==8.0.0

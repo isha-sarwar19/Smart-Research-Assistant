@@ -1,0 +1,589 @@
+2026-02-11 18:51:56,814 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-11 18:51:56,815 - app.core.llm_agent - INFO - Initializing Gemini agent...
+2026-02-11 18:51:56,816 - app.core.llm_agent - INFO - ✅ Gemini agent ready!
+2026-02-11 18:51:56,817 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-11 18:51:56,817 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-11 18:51:56,817 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-11 18:51:56,818 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-11 18:52:01,334 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-11 18:52:01,556 - app.memory.long_term - INFO - ✅ Memory ready with 0 items
+2026-02-11 18:52:01,557 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-11 18:52:30,809 - app.core.orchestrator - INFO - 💬 User Query: what are the latest AI breakthrough?
+2026-02-11 18:52:30,814 - app.memory.long_term - INFO - Searching memory for: what are the latest AI breakthrough?...
+2026-02-11 18:52:31,024 - app.memory.long_term - INFO - Found 0 memories
+2026-02-11 18:52:31,025 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-11 18:52:32,472 - app.core.llm_agent - ERROR - Gemini API error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-11 18:52:32,475 - app.core.orchestrator - ERROR - LLM error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-12 11:22:27,429 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-12 11:22:27,434 - app.core.llm_agent - INFO - Initializing Gemini agent...
+2026-02-12 11:22:27,438 - app.core.llm_agent - INFO - ✅ Gemini agent ready!
+2026-02-12 11:22:27,441 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-12 11:22:27,441 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-12 11:22:27,442 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-12 11:22:27,445 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-12 11:22:37,966 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-12 11:22:38,976 - app.memory.long_term - INFO - ✅ Memory ready with 0 items
+2026-02-12 11:22:38,978 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-12 11:23:06,103 - app.core.orchestrator - INFO - 💬 User Query: what are the latest AI breakthrough?
+2026-02-12 11:23:06,110 - app.memory.long_term - INFO - Searching memory for: what are the latest AI breakthrough?...
+2026-02-12 11:23:06,202 - app.memory.long_term - INFO - Found 0 memories
+2026-02-12 11:23:06,210 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-12 11:23:07,783 - app.core.llm_agent - ERROR - Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+2026-02-12 11:23:07,791 - app.core.orchestrator - ERROR - LLM error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+2026-02-12 11:47:42,254 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-12 11:47:42,255 - app.core.llm_agent - INFO - Initializing Gemini agent...
+2026-02-12 11:47:42,256 - app.core.llm_agent - INFO - ✅ Gemini agent ready!
+2026-02-12 11:47:42,257 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-12 11:47:42,257 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-12 11:47:42,257 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-12 11:47:42,258 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-12 11:47:46,135 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-12 11:47:46,377 - app.memory.long_term - INFO - ✅ Memory ready with 0 items
+2026-02-12 11:47:46,377 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-12 11:47:56,947 - app.core.orchestrator - INFO - 💬 User Query: what are the latest AI breakthrough?
+2026-02-12 11:47:56,949 - app.memory.long_term - INFO - Searching memory for: what are the latest AI breakthrough?...
+2026-02-12 11:47:57,109 - app.memory.long_term - INFO - Found 0 memories
+2026-02-12 11:47:57,110 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-12 11:47:59,074 - app.core.llm_agent - ERROR - Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+2026-02-12 11:47:59,084 - app.core.orchestrator - ERROR - LLM error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+2026-02-12 11:59:06,078 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-12 11:59:06,079 - app.core.llm_agent - INFO - Initializing Gemini agent...
+2026-02-12 11:59:06,080 - app.core.llm_agent - INFO - ✅ Gemini agent ready!
+2026-02-12 11:59:06,081 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-12 11:59:06,081 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-12 11:59:06,081 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-12 11:59:06,081 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-12 11:59:12,012 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-12 11:59:12,234 - app.memory.long_term - INFO - ✅ Memory ready with 0 items
+2026-02-12 11:59:12,235 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-12 11:59:23,156 - app.core.orchestrator - INFO - 💬 User Query: what is sceince?
+2026-02-12 11:59:23,160 - app.memory.long_term - INFO - Searching memory for: what is sceince?...
+2026-02-12 11:59:23,194 - app.memory.long_term - INFO - Found 0 memories
+2026-02-12 11:59:23,196 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-12 11:59:24,667 - app.core.llm_agent - ERROR - Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+2026-02-12 11:59:24,673 - app.core.orchestrator - ERROR - LLM error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+2026-02-12 16:13:53,753 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-12 16:13:53,755 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-12 16:41:18,214 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-12 16:41:18,215 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-12 16:41:18,216 - app.core.groq_agent - ERROR - Failed to initialize Groq Agent: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-02-12 16:49:41,427 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-12 16:49:41,429 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-12 16:49:41,498 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama3-70b-8192
+2026-02-12 16:49:41,499 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-12 16:49:41,499 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-12 16:49:41,499 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-12 16:49:41,500 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-12 16:49:46,601 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-12 16:49:47,055 - app.memory.long_term - INFO - ✅ Memory ready with 0 items
+2026-02-12 16:49:47,058 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-12 16:52:43,534 - app.core.orchestrator - INFO - 💬 User Query: what is retrieval augmented generation?
+2026-02-12 16:52:43,535 - app.memory.long_term - INFO - Searching memory for: what is retrieval augmented generation?...
+2026-02-12 16:52:43,658 - app.memory.long_term - INFO - Found 0 memories
+2026-02-12 16:52:43,659 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-12 16:52:43,842 - app.core.groq_agent - ERROR - Groq API error: Error code: 400 - {'error': {'message': 'The model `llama3-70b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-02-12 16:52:43,844 - app.core.orchestrator - ERROR - LLM error: Error code: 400 - {'error': {'message': 'The model `llama3-70b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-02-12 17:02:42,278 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-12 17:02:42,279 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-12 17:02:42,320 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.1-70b-versatile
+2026-02-12 17:02:42,321 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-12 17:02:42,321 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-12 17:02:42,321 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-12 17:02:42,322 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-12 17:02:46,869 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-12 17:02:47,012 - app.memory.long_term - INFO - ✅ Memory ready with 0 items
+2026-02-12 17:02:47,015 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-12 17:03:24,206 - app.core.orchestrator - INFO - 💬 User Query: what is retrieval augmented generation?
+2026-02-12 17:03:24,207 - app.memory.long_term - INFO - Searching memory for: what is retrieval augmented generation?...
+2026-02-12 17:03:24,225 - app.memory.long_term - INFO - Found 0 memories
+2026-02-12 17:03:24,226 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-12 17:03:24,377 - app.core.groq_agent - ERROR - Groq API error: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-02-12 17:03:24,379 - app.core.orchestrator - ERROR - LLM error: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-02-12 17:39:35,958 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-12 17:39:35,959 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-12 17:39:35,994 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama‑3.1‑8b‑instant
+2026-02-12 17:39:35,995 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-12 17:39:35,995 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-12 17:39:35,995 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-12 17:39:35,996 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-12 17:39:40,894 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-12 17:39:41,028 - app.memory.long_term - INFO - ✅ Memory ready with 0 items
+2026-02-12 17:39:41,029 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-12 17:40:01,744 - app.core.orchestrator - INFO - 💬 User Query: what is Artificial Intelligence?
+2026-02-12 17:40:01,745 - app.memory.long_term - INFO - Searching memory for: what is Artificial Intelligence?...
+2026-02-12 17:40:01,765 - app.memory.long_term - INFO - Found 0 memories
+2026-02-12 17:40:01,767 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-12 17:40:01,943 - app.core.groq_agent - ERROR - Groq API error: Error code: 404 - {'error': {'message': 'The model `llama‑3.1‑8b‑instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-02-12 17:40:01,945 - app.core.orchestrator - ERROR - LLM error: Error code: 404 - {'error': {'message': 'The model `llama‑3.1‑8b‑instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-02-13 11:12:48,852 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 11:12:48,853 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 11:12:48,898 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 11:12:48,899 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 11:12:48,900 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 11:12:48,900 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 11:12:48,901 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 11:12:58,080 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 11:12:58,508 - app.memory.long_term - INFO - ✅ Memory ready with 0 items
+2026-02-13 11:12:58,510 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 11:13:16,567 - app.core.orchestrator - INFO - 💬 User Query: what is artificial intelligence?
+2026-02-13 11:13:16,569 - app.memory.long_term - INFO - Searching memory for: what is artificial intelligence?...
+2026-02-13 11:13:16,588 - app.memory.long_term - INFO - Found 0 memories
+2026-02-13 11:13:16,590 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 11:13:16,916 - app.core.orchestrator - DEBUG - LLM Response: To provide a comprehensive answer to the question "what is artificial intelligence?", I should start by searching for current information on the topic.
+
+TOOL: web_search
+ARGS: {"query": "artificial in...
+2026-02-13 11:13:16,916 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 11:13:16,922 - app.tools.web_search - INFO - 🔍 Searching DuckDuckGo for: artificial intelligence definition
+2026-02-13 11:13:19,531 - app.tools.web_search - ERROR - ❌ Search failed: _get_url() https://links.duckduckgo.com/d.js DuckDuckGoSearchException: Ratelimit
+2026-02-13 11:13:19,538 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 11:13:20,293 - app.core.orchestrator - DEBUG - LLM Response: Unfortunately, the web search tool was unable to retrieve any information due to a rate limit error. However, I can still provide a general answer to the question "what is artificial intelligence?" ba...
+2026-02-13 11:13:20,293 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 11:13:20,294 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T11:13:20.294675
+2026-02-13 11:13:20,395 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 11:17:50,450 - app.core.orchestrator - INFO - 💬 User Query: what is retrieval augmented generation?
+2026-02-13 11:17:50,451 - app.memory.long_term - INFO - Searching memory for: what is retrieval augmented generation?...
+2026-02-13 11:17:50,468 - app.memory.long_term - INFO - Found 1 memories
+2026-02-13 11:17:50,468 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 11:17:50,788 - app.core.orchestrator - DEBUG - LLM Response: To find information on retrieval augmented generation, I should start by searching the web.
+
+TOOL: web_search
+ARGS: {"query": "retrieval augmented generation"}...
+2026-02-13 11:17:50,788 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 11:17:50,791 - app.tools.web_search - INFO - 🔍 Searching DuckDuckGo for: retrieval augmented generation
+2026-02-13 11:17:54,011 - app.tools.web_search - ERROR - ❌ Search failed: _get_url() https://links.duckduckgo.com/d.js DuckDuckGoSearchException: Ratelimit
+2026-02-13 11:17:54,021 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 11:17:55,165 - app.core.orchestrator - DEBUG - LLM Response: Unfortunately, the web search tool was unable to retrieve any information due to a rate limit error. However, I can try to provide a general answer based on my prior knowledge.
+
+Retrieval-augmented ge...
+2026-02-13 11:17:55,165 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 11:17:55,167 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T11:17:55.167843
+2026-02-13 11:17:55,259 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 11:20:54,410 - app.core.orchestrator - INFO - 💬 User Query: what is airport?
+2026-02-13 11:20:54,412 - app.memory.long_term - INFO - Searching memory for: what is airport?...
+2026-02-13 11:20:54,434 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 11:20:54,435 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 11:20:54,926 - app.core.orchestrator - DEBUG - LLM Response: To find the definition and information about an airport, I should start by searching the web.
+
+TOOL: web_search
+ARGS: {"query": "what is an airport"}...
+2026-02-13 11:20:54,926 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 11:20:54,928 - app.tools.web_search - INFO - 🔍 Searching DuckDuckGo for: what is an airport
+2026-02-13 11:20:57,856 - app.tools.web_search - ERROR - ❌ Search failed: _get_url() https://links.duckduckgo.com/d.js DuckDuckGoSearchException: Ratelimit
+2026-02-13 11:20:57,863 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 11:20:58,537 - app.core.orchestrator - DEBUG - LLM Response: Unfortunately, the web search tool was unable to retrieve any information due to a rate limit error. However, I can provide a general definition of an airport based on common knowledge.
+
+An airport is...
+2026-02-13 11:20:58,537 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 11:20:58,541 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T11:20:58.541194
+2026-02-13 11:20:58,623 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 15:00:39,017 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 15:00:39,017 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: Artificial Intelligence
+2026-02-13 15:00:39,663 - app.tools.web_search - ERROR - ❌ Wikipedia search error: Expecting value: line 1 column 1 (char 0)
+2026-02-13 15:00:39,666 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 15:00:39,668 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 15:00:39,920 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 15:00:39,922 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 15:00:39,922 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 15:00:39,922 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 15:00:39,923 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 15:00:48,043 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 15:00:48,704 - app.memory.long_term - INFO - ✅ Memory ready with 3 items
+2026-02-13 15:00:48,705 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 15:02:00,392 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 15:02:00,392 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: Artificial Intelligence
+2026-02-13 15:02:00,820 - app.tools.web_search - ERROR - ❌ Wikipedia search error: Expecting value: line 1 column 1 (char 0)
+2026-02-13 15:02:00,823 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 15:02:00,825 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 15:02:00,890 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 15:02:00,892 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 15:02:00,892 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 15:02:00,892 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 15:02:00,893 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 15:02:08,449 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 15:02:08,763 - app.memory.long_term - INFO - ✅ Memory ready with 3 items
+2026-02-13 15:02:08,765 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 15:04:02,993 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 15:04:02,993 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: Artificial Intelligence
+2026-02-13 15:04:03,926 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 15:04:03,929 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 15:04:03,929 - app.tools.web_scraper - INFO - 📄 Scraping: https://en.wikipedia.org/wiki/Artificial_intelligence
+2026-02-13 15:04:05,842 - app.tools.web_scraper - INFO - ✅ Extracted 5015 characters
+2026-02-13 15:04:05,844 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 15:04:05,846 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 15:04:05,903 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 15:04:05,905 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 15:04:05,905 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 15:04:05,905 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 15:04:05,906 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 15:04:10,812 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 15:04:11,066 - app.memory.long_term - INFO - ✅ Memory ready with 3 items
+2026-02-13 15:04:11,068 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 15:31:55,820 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 15:31:55,821 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 15:31:55,866 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 15:31:55,867 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 15:31:55,867 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 15:31:55,867 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 15:31:55,868 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 15:32:03,164 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 15:32:03,600 - app.memory.long_term - INFO - ✅ Memory ready with 3 items
+2026-02-13 15:32:03,601 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 15:32:54,161 - app.core.orchestrator - INFO - 💬 User Query: who invented the transistor?
+2026-02-13 15:32:54,168 - app.memory.long_term - INFO - Searching memory for: who invented the transistor?...
+2026-02-13 15:32:54,230 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 15:32:54,232 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 15:32:55,787 - app.core.orchestrator - DEBUG - LLM Response: To answer the question of who invented the transistor, I will start by using the web_search tool to find factual information on the topic.
+
+TOOL: web_search
+ARGS: {"query": "inventor of the transistor...
+2026-02-13 15:32:55,788 - app.core.orchestrator - ERROR - Error parsing tool call: Extra data: line 1 column 42 (char 41)
+2026-02-13 15:32:55,792 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 15:32:55,798 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T15:32:55.798282
+2026-02-13 15:32:55,883 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 16:30:31,370 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 16:30:31,371 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 16:30:31,420 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 16:30:31,421 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 16:30:31,422 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 16:30:31,422 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 16:30:31,423 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 16:30:35,068 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 16:30:35,263 - app.memory.long_term - INFO - ✅ Memory ready with 4 items
+2026-02-13 16:30:35,264 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 16:31:16,705 - app.core.orchestrator - INFO - 💬 User Query: who invented transistor?
+2026-02-13 16:31:16,711 - app.memory.long_term - INFO - Searching memory for: who invented transistor?...
+2026-02-13 16:31:16,777 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 16:31:16,778 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 16:31:17,850 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "who invented the transistor"}
+
+Please wait while I search for the information....
+2026-02-13 16:31:17,851 - app.core.orchestrator - ERROR - Error parsing tool call: Extra data: line 1 column 43 (char 42)
+2026-02-13 16:31:17,853 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 16:31:17,855 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T16:31:17.855252
+2026-02-13 16:31:17,903 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 17:00:09,648 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 17:00:09,649 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 17:00:09,687 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 17:00:09,688 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 17:00:09,688 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 17:00:09,688 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 17:00:09,689 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 17:00:14,048 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 17:00:14,188 - app.memory.long_term - INFO - ✅ Memory ready with 5 items
+2026-02-13 17:00:14,188 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 17:00:32,158 - app.core.orchestrator - INFO - 💬 User Query: who invented transistor?
+2026-02-13 17:00:32,165 - app.memory.long_term - INFO - Searching memory for: who invented transistor?...
+2026-02-13 17:00:32,215 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 17:00:32,216 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 17:00:32,454 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "who invented the transistor"}...
+2026-02-13 17:00:32,454 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 17:00:32,455 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: who invented the transistor
+2026-02-13 17:00:33,338 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 17:00:33,343 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 17:00:33,713 - app.core.orchestrator - DEBUG - LLM Response: The transistor was invented by physicists John Bardeen, Walter Brattain, and William Shockley at Bell Labs in 1947, as stated on https://en.wikipedia.org/wiki/Transistor. They shared the 1956 Nobel Pr...
+2026-02-13 17:00:33,713 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 17:00:33,716 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T17:00:33.716896
+2026-02-13 17:00:33,805 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 17:12:43,844 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 17:12:43,847 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 17:12:43,943 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 17:12:43,945 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 17:12:43,946 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 17:12:43,946 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 17:12:43,949 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 17:12:50,278 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 17:12:51,113 - app.memory.long_term - INFO - ✅ Memory ready with 6 items
+2026-02-13 17:12:51,114 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 17:13:10,381 - app.core.orchestrator - INFO - 💬 User Query: who invented transistor?
+2026-02-13 17:13:10,384 - app.memory.long_term - INFO - Searching memory for: who invented transistor?...
+2026-02-13 17:13:10,438 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 17:13:10,439 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 17:13:10,664 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "who invented the transistor"}...
+2026-02-13 17:13:10,665 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 17:13:10,666 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: who invented the transistor
+2026-02-13 17:13:11,554 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 17:13:11,559 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 17:13:11,826 - app.core.orchestrator - DEBUG - LLM Response: The transistor was invented by physicists John Bardeen, Walter Brattain, and William Shockley at Bell Labs in 1947. They shared the 1956 Nobel Prize for their invention. 
+
+Source: 
+https://en.wikipedi...
+2026-02-13 17:13:11,826 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 17:13:11,829 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T17:13:11.829886
+2026-02-13 17:13:11,925 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 17:36:20,686 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 17:36:20,696 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 17:36:20,788 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 17:36:20,790 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 17:36:20,791 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 17:36:20,791 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 17:36:20,793 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 17:36:27,271 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 17:36:27,439 - app.memory.long_term - INFO - ✅ Memory ready with 7 items
+2026-02-13 17:36:27,441 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 17:37:33,676 - app.core.orchestrator - INFO - 💬 User Query: who is quaid e azam?
+2026-02-13 17:37:33,681 - app.memory.long_term - INFO - Searching memory for: who is quaid e azam?...
+2026-02-13 17:37:33,976 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 17:37:33,978 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 17:37:34,247 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "Quaid e Azam"}...
+2026-02-13 17:37:34,248 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 17:37:34,249 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: Quaid e Azam
+2026-02-13 17:37:35,262 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 17:37:35,273 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 17:37:35,889 - app.core.orchestrator - DEBUG - LLM Response: Quaid e Azam refers to Muhammad Ali Jinnah, who is revered in Pakistan as the "Great Leader" and "Father of the Nation". He is the founder of Pakistan and his birthday is also observed. 
+
+Source: 
+htt...
+2026-02-13 17:37:35,890 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 17:37:35,895 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T17:37:35.895070
+2026-02-13 17:37:36,183 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 17:37:52,842 - app.core.orchestrator - INFO - 💬 User Query: who is Bisma?
+2026-02-13 17:37:52,847 - app.memory.long_term - INFO - Searching memory for: who is Bisma?...
+2026-02-13 17:37:52,946 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 17:37:52,956 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 17:37:53,190 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "Bisma"}...
+2026-02-13 17:37:53,190 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 17:37:53,195 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: Bisma
+2026-02-13 17:37:54,091 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 17:37:54,098 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 17:37:55,434 - app.core.orchestrator - DEBUG - LLM Response: Based on the search results, there are multiple individuals with the name "Bisma". 
+
+1. Bisma Asif is an Australian politician who represents Sandgate in the Legislative Assembly of Queensland and is ...
+2026-02-13 17:37:55,434 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 17:37:55,440 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T17:37:55.440384
+2026-02-13 17:37:55,720 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 17:38:19,619 - app.core.orchestrator - INFO - 💬 User Query: What is Machine Learning?
+2026-02-13 17:38:19,629 - app.memory.long_term - INFO - Searching memory for: What is Machine Learning?...
+2026-02-13 17:38:19,768 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 17:38:19,774 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 17:38:20,012 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "Machine Learning definition"}...
+2026-02-13 17:38:20,012 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 17:38:20,018 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: Machine Learning definition
+2026-02-13 17:38:21,043 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 17:38:21,052 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 17:38:21,365 - app.core.orchestrator - DEBUG - LLM Response: Based on the search results, I will use the first result to get a comprehensive definition of Machine Learning.
+
+TOOL: web_scraper
+ARGS: {"url": "https://en.wikipedia.org/wiki/Machine_learning"}...
+2026-02-13 17:38:21,365 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_scraper
+2026-02-13 17:38:21,370 - app.tools.web_scraper - INFO - 📄 Scraping: https://en.wikipedia.org/wiki/Machine_learning
+2026-02-13 17:38:22,713 - app.tools.web_scraper - INFO - ✅ Extracted 5015 characters
+2026-02-13 17:38:22,716 - app.core.orchestrator - INFO - 🔄 Iteration 3/5
+2026-02-13 17:38:23,490 - app.core.orchestrator - DEBUG - LLM Response: Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus...
+2026-02-13 17:38:23,491 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 17:38:23,496 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T17:38:23.496612
+2026-02-13 17:38:23,773 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 17:39:03,096 - app.core.orchestrator - INFO - 💬 User Query: Name the list of pakistani good dramas?
+2026-02-13 17:39:03,100 - app.memory.long_term - INFO - Searching memory for: Name the list of pakistani good dramas?...
+2026-02-13 17:39:03,401 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 17:39:03,407 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 17:39:03,626 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "list of good Pakistani dramas"}...
+2026-02-13 17:39:03,626 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 17:39:03,629 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: list of good Pakistani dramas
+2026-02-13 17:39:04,647 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 17:39:04,655 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 17:39:05,290 - app.core.orchestrator - DEBUG - LLM Response: Based on the search results, a comprehensive list of good Pakistani dramas is not provided. However, some relevant information can be found on the following URLs:
+
+* https://en.wikipedia.org/wiki/Paki...
+2026-02-13 17:39:05,290 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_scraper
+2026-02-13 17:39:05,294 - app.tools.web_scraper - INFO - 📄 Scraping: https://en.wikipedia.org/wiki/Pakistani_dramas
+2026-02-13 17:39:06,591 - app.tools.web_scraper - INFO - ✅ Extracted 5015 characters
+2026-02-13 17:39:06,596 - app.core.orchestrator - INFO - 🔄 Iteration 3/5
+2026-02-13 17:39:07,629 - app.core.orchestrator - DEBUG - LLM Response: Based on the scraped data from https://en.wikipedia.org/wiki/Pakistani_dramas, some popular Pakistani dramas include:
+
+* Khuda Ki Basti (1969)
+* Humsafar
+* Zindagi Gulzar Hai
+* Khaani
+* Aisi Hai Tanha...
+2026-02-13 17:39:07,630 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_scraper
+2026-02-13 17:39:07,634 - app.tools.web_scraper - INFO - 📄 Scraping: https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Geo_Entertainment
+2026-02-13 17:39:08,955 - app.tools.web_scraper - INFO - ✅ Extracted 5015 characters
+2026-02-13 17:39:08,958 - app.core.orchestrator - INFO - 🔄 Iteration 4/5
+2026-02-13 17:39:11,185 - app.core.orchestrator - DEBUG - LLM Response: Based on the scraped data from https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Geo_Entertainment, some popular Pakistani dramas include:
+
+* Khuda Ki Basti (1969)
+* Humsafar
+* Zindagi Gulza...
+2026-02-13 17:39:11,186 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 17:39:11,192 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T17:39:11.192000
+2026-02-13 17:39:11,474 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 17:41:36,157 - app.core.orchestrator - INFO - 💬 User Query: what is crew AI?
+2026-02-13 17:41:36,162 - app.memory.long_term - INFO - Searching memory for: what is crew AI?...
+2026-02-13 17:41:36,398 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 17:41:36,412 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 17:41:36,738 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "Crew AI"}...
+2026-02-13 17:41:36,738 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 17:41:36,740 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: Crew AI
+2026-02-13 17:41:37,603 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 17:41:37,611 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 17:41:37,950 - app.core.orchestrator - DEBUG - LLM Response: Crew AI is a multi-agent orchestration framework for AI agents. It is listed as an open-source artificial intelligence software on Wikipedia. 
+
+Source: https://en.wikipedia.org/wiki/Lists_of_open-sour...
+2026-02-13 17:41:37,950 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 17:41:37,954 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T17:41:37.954825
+2026-02-13 17:41:38,075 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-13 18:52:23,282 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-13 18:52:23,286 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-13 18:52:23,349 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-13 18:52:23,351 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-13 18:52:23,351 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-13 18:52:23,351 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-13 18:52:23,352 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-13 18:52:31,916 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-13 18:52:32,068 - app.memory.long_term - INFO - ✅ Memory ready with 12 items
+2026-02-13 18:52:32,069 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-13 18:52:56,127 - app.core.orchestrator - INFO - 💬 User Query: hi
+2026-02-13 18:52:56,131 - app.memory.long_term - INFO - Searching memory for: hi...
+2026-02-13 18:52:56,241 - app.memory.long_term - INFO - Found 2 memories
+2026-02-13 18:52:56,243 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-13 18:52:56,577 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "hello"}...
+2026-02-13 18:52:56,578 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-13 18:52:56,580 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: hello
+2026-02-13 18:52:58,818 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-13 18:52:58,828 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-13 18:52:59,500 - app.core.orchestrator - DEBUG - LLM Response: Based on the search results, the term "hello" is a salutation or greeting in the English language, first attested in writing from 1826 (https://en.wikipedia.org/wiki/Hello). It can be used as a greeti...
+2026-02-13 18:52:59,501 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-13 18:52:59,506 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-13T18:52:59.505978
+2026-02-13 18:52:59,589 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 12:41:03,560 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-15 12:41:03,567 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-15 12:41:03,636 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-15 12:41:03,637 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-15 12:41:03,638 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-15 12:41:03,638 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-15 12:41:03,640 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-15 12:41:07,665 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-15 12:41:08,068 - app.memory.long_term - INFO - ✅ Memory ready with 13 items
+2026-02-15 12:41:08,069 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-15 12:41:25,505 - app.core.orchestrator - INFO - 💬 User Query: Hi. how are you?
+2026-02-15 12:41:25,513 - app.memory.long_term - INFO - Searching memory for: Hi. how are you?...
+2026-02-15 12:41:25,587 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 12:41:25,589 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 12:41:26,075 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "hello response"}...
+2026-02-15 12:41:26,076 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-15 12:41:26,079 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: hello response
+2026-02-15 12:41:26,976 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-15 12:41:26,986 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-15 12:41:27,584 - app.core.orchestrator - DEBUG - LLM Response: Based on the search results, there isn't a direct answer to the question "Hi. how are you?" as the results are about various topics related to the word "hello". However, considering the context of a g...
+2026-02-15 12:41:27,584 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 12:41:27,585 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T12:41:27.585395
+2026-02-15 12:41:27,671 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 12:43:51,798 - app.core.orchestrator - INFO - 💬 User Query: what as ask you earlier?
+2026-02-15 12:43:51,804 - app.memory.long_term - INFO - Searching memory for: what as ask you earlier?...
+2026-02-15 12:43:51,838 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 12:43:51,841 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 12:43:52,624 - app.core.orchestrator - DEBUG - LLM Response: TOOL: web_search
+ARGS: {"query": "user question history"}...
+2026-02-15 12:43:52,625 - app.core.orchestrator - INFO - 🛠️  Calling tool: web_search
+2026-02-15 12:43:52,630 - app.tools.web_search - INFO - 🔎 Wikipedia searching for: user question history
+2026-02-15 12:43:53,551 - app.tools.web_search - INFO - ✅ Wiki found 5 results
+2026-02-15 12:43:53,555 - app.core.orchestrator - INFO - 🔄 Iteration 2/5
+2026-02-15 12:43:53,781 - app.core.orchestrator - DEBUG - LLM Response: You asked me earlier "Hi. how are you?" and "who invented transistor?"...
+2026-02-15 12:43:53,781 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 12:43:53,784 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T12:43:53.784828
+2026-02-15 12:43:53,838 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 12:53:14,293 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-15 12:53:14,302 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-15 12:53:14,356 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-15 12:53:14,357 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-15 12:53:14,358 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-15 12:53:14,358 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-15 12:53:14,359 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-15 12:53:18,392 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-15 12:53:18,552 - app.memory.long_term - INFO - ✅ Memory ready with 15 items
+2026-02-15 12:53:18,553 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-15 12:53:24,500 - app.core.orchestrator - INFO - 💬 User Query: hi
+2026-02-15 12:53:24,509 - app.memory.long_term - INFO - Searching memory for: hi...
+2026-02-15 12:53:24,570 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 12:53:24,572 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 12:53:24,829 - app.core.orchestrator - DEBUG - LLM Response: Hi, how are you today?...
+2026-02-15 12:53:24,829 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 12:53:24,830 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T12:53:24.830928
+2026-02-15 12:53:24,866 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 12:53:28,675 - app.core.orchestrator - INFO - 💬 User Query: i am fine 
+2026-02-15 12:53:28,681 - app.memory.long_term - INFO - Searching memory for: i am fine ...
+2026-02-15 12:53:28,717 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 12:53:28,718 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 12:53:28,932 - app.core.orchestrator - DEBUG - LLM Response: That's great to hear that you're fine. Is there anything else you'd like to talk about or any questions I can help with?...
+2026-02-15 12:53:28,932 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 12:53:28,937 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T12:53:28.937146
+2026-02-15 12:53:28,994 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 12:53:39,382 - app.core.orchestrator - INFO - 💬 User Query: yes i wnat to ask someone
+2026-02-15 12:53:39,387 - app.memory.long_term - INFO - Searching memory for: yes i wnat to ask someone...
+2026-02-15 12:53:39,432 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 12:53:39,434 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 12:53:39,685 - app.core.orchestrator - DEBUG - LLM Response: You want to ask someone something. Who would you like to ask, and what's your question about?...
+2026-02-15 12:53:39,685 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 12:53:39,690 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T12:53:39.690100
+2026-02-15 12:53:39,748 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 12:54:31,092 - app.core.orchestrator - INFO - 💬 User Query: what we should need to do in our life?
+2026-02-15 12:54:31,100 - app.memory.long_term - INFO - Searching memory for: what we should need to do in our life?...
+2026-02-15 12:54:31,146 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 12:54:31,148 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 12:54:31,613 - app.core.orchestrator - DEBUG - LLM Response: In life, it's essential to find purpose, set goals, and work towards achieving them. This can include pursuing education, building meaningful relationships, taking care of one's physical and mental he...
+2026-02-15 12:54:31,613 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 12:54:31,619 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T12:54:31.619379
+2026-02-15 12:54:31,674 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 12:56:08,065 - app.core.orchestrator - INFO - 💬 User Query: mein mphill ki student hoon . mera research year chal raha hai. laikn mein phrti nhi hoon . kia kroon?
+2026-02-15 12:56:08,073 - app.memory.long_term - INFO - Searching memory for: mein mphill ki student hoon . mera research year c...
+2026-02-15 12:56:08,123 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 12:56:08,125 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 12:56:09,026 - app.core.orchestrator - DEBUG - LLM Response: You're an MPhil student and you're feeling stuck in your research year. That can be a challenging and frustrating experience. 
+
+Firstly, take a deep breath and acknowledge that it's normal to feel thi...
+2026-02-15 12:56:09,027 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 12:56:09,031 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T12:56:09.031848
+2026-02-15 12:56:09,130 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 13:04:23,339 - app.core.orchestrator - INFO - 💬 User Query:  what i ask you earlier?
+2026-02-15 13:04:23,343 - app.memory.long_term - INFO - Searching memory for:  what i ask you earlier?...
+2026-02-15 13:04:23,382 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 13:04:23,383 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 13:04:23,666 - app.core.orchestrator - DEBUG - LLM Response: You asked me earlier "Hi. how are you?" and "who invented transistor?"...
+2026-02-15 13:04:23,666 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 13:04:23,671 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T13:04:23.671653
+2026-02-15 13:04:23,715 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 13:09:02,091 - app.core.orchestrator - INFO - 🚀 Initializing Agent Orchestrator...
+2026-02-15 13:09:02,097 - app.core.orchestrator - INFO - Initializing Groq agent...
+2026-02-15 13:09:02,185 - app.core.groq_agent - INFO - ✅ Groq Agent initialized with model: llama-3.3-70b-versatile
+2026-02-15 13:09:02,187 - app.tools.base - DEBUG - Initialized tool: web_search
+2026-02-15 13:09:02,187 - app.tools.base - DEBUG - Initialized tool: web_scraper
+2026-02-15 13:09:02,187 - app.memory.long_term - INFO - Initializing long-term memory...
+2026-02-15 13:09:02,190 - app.memory.embeddings - INFO - Loading embedding model (first time takes 30 seconds)...
+2026-02-15 13:09:06,641 - app.memory.embeddings - INFO - ✅ Embedding model loaded!
+2026-02-15 13:09:06,946 - app.memory.long_term - INFO - ✅ Memory ready with 21 items
+2026-02-15 13:09:06,948 - app.core.orchestrator - INFO - ✅ Orchestrator ready!
+2026-02-15 13:09:42,047 - app.core.orchestrator - INFO - 💬 User Query: hi
+2026-02-15 13:09:42,053 - app.memory.long_term - INFO - Searching memory for: hi...
+2026-02-15 13:09:42,289 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 13:09:42,298 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 13:09:42,667 - app.core.orchestrator - DEBUG - LLM Response: Hi, how are you today?...
+2026-02-15 13:09:42,668 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 13:09:42,673 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T13:09:42.673376
+2026-02-15 13:09:42,762 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 13:11:27,124 - app.core.orchestrator - INFO - 💬 User Query: my name is isha
+2026-02-15 13:11:27,131 - app.memory.long_term - INFO - Searching memory for: my name is isha...
+2026-02-15 13:11:27,283 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 13:11:27,293 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 13:11:27,636 - app.core.orchestrator - DEBUG - LLM Response: It's nice to meet you, Isha. Is there something I can help you with or would you like to chat?...
+2026-02-15 13:11:27,636 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 13:11:27,640 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T13:11:27.640633
+2026-02-15 13:11:27,748 - app.core.orchestrator - INFO - 💾 Saved to memory
+2026-02-15 13:11:35,718 - app.core.orchestrator - INFO - 💬 User Query: what is my name?
+2026-02-15 13:11:35,725 - app.memory.long_term - INFO - Searching memory for: what is my name?...
+2026-02-15 13:11:35,791 - app.memory.long_term - INFO - Found 2 memories
+2026-02-15 13:11:35,796 - app.core.orchestrator - INFO - 🔄 Iteration 1/5
+2026-02-15 13:11:36,138 - app.core.orchestrator - DEBUG - LLM Response: You've already told me your name, Isha. It's nice to recall that we've met before. Is there something else I can help you with?...
+2026-02-15 13:11:36,139 - app.core.orchestrator - INFO - ✅ Final answer generated
+2026-02-15 13:11:36,144 - app.memory.long_term - DEBUG - Adding to memory: conv_2026-02-15T13:11:36.144093
+2026-02-15 13:11:36,238 - app.core.orchestrator - INFO - 💾 Saved to memory
