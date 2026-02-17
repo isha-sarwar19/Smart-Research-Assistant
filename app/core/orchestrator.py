@@ -11,6 +11,7 @@ from datetime import datetime
 from app.core.groq_agent import GroqAgent
 from app.tools.web_search import WebSearchTool
 from app.tools.web_scraper import WebScraperTool
+from app.tools.web_crawler import WebCrawlerTool
 from app.memory.long_term import LongTermMemory
 from app.utils.logger import setup_logger
 from config.settings import settings
@@ -34,6 +35,7 @@ class AgentOrchestrator:
         self.tools = {
             "web_search": WebSearchTool(),
             "web_scraper": WebScraperTool(),
+            "web_crawler": WebCrawlerTool(),
         }
         
         # Initialize memory
@@ -105,6 +107,27 @@ class AgentOrchestrator:
                 conversation_history.append(f"Tool: {tool_name}")
                 conversation_history.append(f"Result: {str(result)[:100]}...")
                 
+            elif "TOOL:" in response:
+                # AI tried to use a tool but format was wrong
+                logger.warning("⚠️ Tool call detected but parsing failed")
+                logger.warning(f"Response snippet: {response[:300]}")
+                
+                # Give AI another chance with clearer instructions
+                messages.append({
+                    "role": "model",
+                    "content": response
+                })
+                messages.append({
+                    "role": "user",
+                    "content": """Your tool call format was incorrect. Use EXACTLY this format:
+
+TOOL: web_search
+ARGS: {"query": "your query here"}
+
+Do NOT add _MSG, _ARGS, or any other text. Try again with the correct format."""
+                })
+                continue
+                
             else:
                 logger.info("✅ Final answer generated")
                 
@@ -120,25 +143,46 @@ class AgentOrchestrator:
         tools_description = """
 Available Tools (use EXACT format shown):
 
-1. web_search
-Format:
+1. web_search - Search the web for information
+   Format (COPY EXACTLY):
+   TOOL: web_search
+   ARGS: {"query": "your search query"}
+
+2. web_scraper - Extract content from a specific URL
+   Format (COPY EXACTLY):
+   TOOL: web_scraper
+   ARGS: {"url": "https://example.com"}
+
+3. web_crawler - Deep research by crawling multiple pages
+   Format (COPY EXACTLY):
+   TOOL: web_crawler
+   ARGS: {"url": "https://example.com", "max_depth": 2}
+
+CRITICAL FORMATTING RULES:
+- Use EXACTLY "TOOL: web_search" NOT "TOOL: web_search_MSG" or any variation
+- Use EXACTLY "ARGS: {" with proper JSON format
+- Do NOT add any text, explanation, or comments after the JSON
+- Do NOT say "please wait" or "I'm searching" after the tool call
+- Just output the TOOL and ARGS lines, nothing else
+
+✅ CORRECT Example:
 TOOL: web_search
-ARGS: {"query": "your search query"}
+ARGS: {"query": "Vaival Technologies company"}
 
-2. web_scraper
-Format:
-TOOL: web_scraper
-ARGS: {"url": "https://example.com"}
+❌ WRONG Examples:
+TOOL: web_search_MSG
+ARGS {"query": "Vaival"}
+TOOL: web_search
+ARGS: {"query": "Vaival"} - Searching now...
 
-When calling a tool:
-- When you need factual information, or definitions, use web_search
-- When web_search returns relevant pages with URLs, use web_scraper
-- Do NOT include any explanation or extra text.
+When to use each tool:
+- Use web_search for factual information, definitions, or finding relevant pages
+- Use web_crawler when you need Deep Research or comprehensive topic exploration
+- Use web_scraper when web_search returns specific URLs you need to read
 - Use the returned title, snippet, and URL in your reasoning
-- Do NOT say "please wait" or anything after JSON.
 
 You MUST only use the actual results returned by tools.
-You MUST NOT answer from internal knowledge IF the user asks for a specific fact/research.
+You MUST NOT answer from internal knowledge IF the user asks for specific facts/research.
 """
 
         context = f"""You are a smart research assistant with access to web search and web scraping.
@@ -172,35 +216,49 @@ Think step by step. If you need a tool, call it. If not, answer directly."""
         return context
 
 
-    # ✅ FIXED TOOL PARSER (ROBUST)
+    # ✅ IMPROVED TOOL PARSER (MORE ROBUST)
     def _parse_tool_call(self, response: str) -> Dict[str, Any] | None:
         """
-        Robust tool call parser.
-        Extracts TOOL and JSON ARGS only.
+        Robust tool call parser that handles various formats.
+        Extracts TOOL and JSON ARGS with flexibility.
         """
-
         try:
+            # Pattern to match TOOL: followed by tool name (capture base name)
             tool_pattern = r"TOOL:\s*(\w+)"
-            args_pattern = r"ARGS:\s*(\{.*?\})"
-
-            tool_match = re.search(tool_pattern, response)
+            # Pattern to match ARGS: followed by JSON (handles multiline)
+            args_pattern = r"ARGS:\s*(\{[^}]*\})"
+            
+            tool_match = re.search(tool_pattern, response, re.IGNORECASE)
             args_match = re.search(args_pattern, response, re.DOTALL)
-
+            
             if not tool_match or not args_match:
                 return None
-
-            tool_name = tool_match.group(1)
-            args_str = args_match.group(1)
-
+            
+            # Extract tool name and remove any suffixes like _MSG, _ARGS
+            tool_name_raw = tool_match.group(1)
+            tool_name = tool_name_raw.replace("_MSG", "").replace("_ARGS", "").strip()
+            
+            # Validate tool name against available tools
+            valid_tools = ["web_search", "web_scraper", "web_crawler"]
+            if tool_name not in valid_tools:
+                logger.warning(f"Invalid tool name: {tool_name} (raw: {tool_name_raw})")
+                return None
+            
+            # Extract and parse JSON args
+            args_str = args_match.group(1).strip()
             tool_args = json.loads(args_str)
-
+            
+            logger.info(f"✅ Parsed tool: {tool_name} with args: {tool_args}")
+            
             return {
                 "tool": tool_name,
                 "args": tool_args
             }
-
+        
         except json.JSONDecodeError as e:
-            logger.error(f"JSON decode error in tool parsing: {e}")
+            logger.error(f"JSON decode error: {e}")
+            if 'args_str' in locals():
+                logger.error(f"Failed to parse JSON: {args_str}")
             return None
         except Exception as e:
             logger.error(f"Unexpected parsing error: {e}")
@@ -254,6 +312,9 @@ Think step by step. If you need a tool, call it. If not, answer directly."""
             logger.info("💾 Saved to memory")
         except Exception as e:
             logger.error(f"Memory save error: {e}")
+
+
+
 
 
 

@@ -11,23 +11,10 @@ A smart research assistant powered by Groq, designed to help you find informatio
 - **Wikipedia Search**: Uses Wikipedia API for factual information retrieval.
 - **Web Interface**: A clean web interface built with `Streamlit`.
 - **Environment Management**: Secure configuration using `.env` files.
+- **Deep Research**: Built-in `WebCrawlerTool` for recursive web crawling and deep research.
+- **REST API**: Fully functional `FastAPI` server exposing the agent as a RESTful API.
 
-## Project Structure
 
-
-├── app
-│   ├── core          # Core logic (Agent, Orchestrator)
-│   ├── memory        # Memory management (Embeddings, Vector DB)
-│   ├── tools         # Tools (Web Scraper, Search, etc.)
-│   └── utils         # Utilities (Logger, etc.)
-├── config            # Configuration settings
-├── data              # Data storage (Logs, Vector DB)
-├── tests             # Unit tests
-├── main.py           # CLI Entry point
-├── streamlit_app.py  # Streamlit App Entry point
-├── requirements.txt  # Project dependencies
-└── README.md         # Project documentation
-```
 
 ## Prerequisites
 
@@ -74,5 +61,15 @@ Run the Streamlit app:
 ```bash
 streamlit run streamlit_app.py
 ```
+
+### API Server (FastAPI)
+
+Run the REST API server:
+```bash
+uvicorn app.api.main:app --reload
+```
+The API will be available at `http://localhost:8000`.
+- **Documentation**: `http://localhost:8000/docs`
+- **Query Endpoint**: `POST /api/v1/query`
 
 
